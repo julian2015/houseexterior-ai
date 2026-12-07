@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="See a before-and-after exterior makeover and try House Exterior AI on a photo of your own home.">
+    <meta name="theme-color" content="#f8faf6">
+    <title>House Exterior AI | Before &amp; After</title>
+    <link rel="preconnect" href="https://cdn.houseexterior.ai">
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f8faf6;
+        --ink: #18231b;
+        --muted: #526054;
+        --line: #d8e1d4;
+        --accent: #2c521d;
+        --accent-hover: #203d16;
+        --image-placeholder: #e5ebdf;
+        --radius: 0.75rem;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--paper);
+        color: var(--ink);
+      }
+
+      .wrap {
+        width: min(72rem, 100% - 3rem);
+        margin-inline: auto;
+      }
+
+      .masthead {
+        padding-block: 1.375rem;
+        border-bottom: 1px solid var(--line);
+        color: var(--accent);
+        font-size: 0.875rem;
+        font-weight: 750;
+        letter-spacing: 0.075em;
+        text-transform: uppercase;
+      }
+
+      main {
+        padding-block: clamp(2.75rem, 6vw, 4.75rem) 3rem;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.75rem, 7vw, 5.5rem);
+        line-height: 1.04;
+        letter-spacing: -0.065em;
+        font-weight: 720;
+        text-wrap: balance;
+      }
+
+      .summary {
+        max-width: 37rem;
+        margin: 1.125rem 0 1.5rem;
+        color: var(--muted);
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        line-height: 1.55;
+        text-wrap: pretty;
+      }
+
+      .visit {
+        display: inline-flex;
+        align-items: center;
+        min-height: 3rem;
+        padding: 0.75rem 1.25rem;
+        border-radius: var(--radius);
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.9375rem;
+        font-weight: 680;
+        text-decoration: none;
+      }
+
+      .visit:hover {
+        background: var(--accent-hover);
+      }
+
+      .visit:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      .comparison {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+        margin-top: clamp(2.5rem, 5vw, 4rem);
+      }
+
+      figure {
+        min-width: 0;
+        margin: 0;
+      }
+
+      .photo {
+        overflow: hidden;
+        aspect-ratio: 3 / 2;
+        border-radius: var(--radius);
+        background: var(--image-placeholder);
+      }
+
+      .photo img {
+        display: block;
+        width: 200%;
+        height: auto;
+      }
+
+      .photo--after img {
+        transform: translateX(-50%);
+      }
+
+      figcaption {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.25rem 0.75rem;
+        padding: 0.75rem 0.125rem 0;
+        font-size: 0.875rem;
+        line-height: 1.4;
+      }
+
+      figcaption span {
+        color: var(--muted);
+      }
+
+      @media (max-width: 39rem) {
+        .wrap {
+          width: calc(100% - 2rem);
+        }
+
+        .comparison {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 1.375rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="masthead wrap">House Exterior AI</header>
+    <main class="wrap">
+      <h1>Picture a new exterior.</h1>
+      <p class="summary">Preview new paint colors, door styles, or a full exterior makeover on a photo of your home.</p>
+      <a class="visit" href="https://houseexterior.ai/">Try House Exterior AI</a>
+
+      <section class="comparison" aria-label="Before and after exterior design example">
+        <figure>
+          <div class="photo">
+            <img src="https://cdn.houseexterior.ai/houseexterior/craftsman.4c60f1438cd66e24.webp" width="2172" height="724" fetchpriority="high" alt="Beige Craftsman house with white porch railings and a brown front door">
+          </div>
+          <figcaption><strong>Before</strong><span>Original exterior</span></figcaption>
+        </figure>
+        <figure>
+          <div class="photo photo--after">
+            <img src="https://cdn.houseexterior.ai/houseexterior/craftsman.4c60f1438cd66e24.webp" width="2172" height="724" alt="The same house with cream siding, cedar porch posts, and a forest-green front door">
+          </div>
+          <figcaption><strong>After</strong><span>AI design concept</span></figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
